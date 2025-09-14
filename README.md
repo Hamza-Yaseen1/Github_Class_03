@@ -15,9 +15,6 @@ And Git is like your **diary/notebook** that saves every change you make.
   * Draft 2 (with corrections)
   * Final Copy
 * Git saves all these versions.
-
-🖼️ Screenshot Idea: Show **Git logo** or a **project folder before Git**.
-
 ---
 
 ## 🔑 What is GitHub?
@@ -25,7 +22,6 @@ And Git is like your **diary/notebook** that saves every change you make.
 * GitHub is a **website** where you upload your Git projects so others can see, use, or collaborate.
 * Example: You wrote a recipe in your diary (Git). Now, you share it with friends online (GitHub).
 
-🖼️ Screenshot Idea: Open **github.com homepage**.
 
 ---
 
@@ -59,7 +55,6 @@ git config --list
 
 👉 Shows your saved name and email.
 
-🖼️ Screenshot Idea: Show `git config --list` result.
 
 ---
 
@@ -73,7 +68,6 @@ git init
 
 👉 Like creating a new diary for your project.
 
-🖼️ Screenshot Idea: Show `git init` in CMD/Terminal.
 
 ---
 
@@ -85,7 +79,6 @@ git status
 
 👉 See what’s changed in your project.
 
-🖼️ Screenshot Idea: Show **untracked files** in terminal.
 
 ---
 
@@ -103,7 +96,6 @@ Or add all files:
 git add .
 ```
 
-🖼️ Screenshot Idea: Highlight command `git add .`
 
 ---
 
@@ -115,7 +107,6 @@ git commit -m "Your message"
 
 👉 Save the version with a note (like writing a date on your diary entry).
 
-🖼️ Screenshot Idea: Show **commit message in terminal**.
 
 ---
 
@@ -127,7 +118,6 @@ git remote add origin https://github.com/username/repo.git
 
 👉 Tell Git: “This is my online diary location.”
 
-🖼️ Screenshot Idea: Copy repo URL from GitHub → Paste in terminal.
 
 ---
 
@@ -139,7 +129,6 @@ git push -u origin main
 
 👉 Send your local diary (Git) to the online world (GitHub).
 
-🖼️ Screenshot Idea: Show **code uploaded on GitHub repo**.
 
 ---
 
@@ -151,7 +140,6 @@ git clone https://github.com/username/repo.git
 
 👉 Copy someone else’s diary into your notebook.
 
-🖼️ Screenshot Idea: Clone a repo & show folder created.
 
 ---
 
@@ -162,7 +150,6 @@ git clone https://github.com/username/repo.git
   You wear a wig → that wig is a **branch**.
   If you like it, merge it with your main style. If not, remove it. 😅
 
-🖼️ Screenshot Idea: Show GitHub’s **branch dropdown menu**.
 
 ---
 
@@ -171,7 +158,6 @@ git clone https://github.com/username/repo.git
 * A `README.md` is like the **cover page** of your project.
 * It tells people what your project is about, how to use it, and any notes.
 
-🖼️ Screenshot Idea: Open a sample repo and highlight `README.md`.
 
 ---
 
